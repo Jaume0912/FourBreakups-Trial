@@ -3,10 +3,10 @@
 # ⚡ FourBreakups
 ### Estrategia automatizada de rupturas para NinjaTrader 8
 
-![Trial](https://img.shields.io/badge/Versión-Trial%2014%20días-blue)
-![Platform](https://img.shields.io/badge/Plataforma-NinjaTrader%208-orange)
-![Account](https://img.shields.io/badge/Cuenta-Sim101-lightgrey)
-![License](https://img.shields.io/badge/Licencia-Propietaria-red)
+[![Trial](https://img.shields.io/badge/Versión-Trial%2014%20días-blue)](#instalación-rápida-solo-para-probarla)
+[![Platform](https://img.shields.io/badge/Plataforma-NinjaTrader%208-orange)](https://ninjatrader.com)
+[![Account](https://img.shields.io/badge/Cuenta-Sim101-lightgrey)](#instalación-rápida-solo-para-probarla)
+[![License](https://img.shields.io/badge/Licencia-Propietaria-red)](mailto:mydatatraffic@gmail.com)
 
 </div>
 
