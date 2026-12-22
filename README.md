@@ -1,32 +1,60 @@
-# FourBreakups — Estrategia para NinjaTrader 8
+<div align="center">
 
-**Versión de prueba (Trial, 14 días, cuenta Sim101)**
+# ⚡ FourBreakups
+### Estrategia automatizada de rupturas para NinjaTrader 8
 
-FourBreakups es una estrategia automatizada para NinjaTrader 8 que integra 4 estrategias de ruptura (breakout) diferentes, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
+![Trial](https://img.shields.io/badge/Versión-Trial%2014%20días-blue)
+![Platform](https://img.shields.io/badge/Plataforma-NinjaTrader%208-orange)
+![Account](https://img.shields.io/badge/Cuenta-Sim101-lightgrey)
+![License](https://img.shields.io/badge/Licencia-Propietaria-red)
 
-## Qué incluye esta descarga
+</div>
 
-- El complemento NinjaScript (.dll + Info.xml) listo para importar en NinjaTrader 8.
-- 14 días de prueba completa, **limitada a la cuenta de simulación Sim101** (sin operativa con dinero real).
+---
 
-## Qué NO incluye
+**FourBreakups** integra **4 estrategias de ruptura (breakout) diferentes**, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
 
-- Los manuales de instalación, configuración y uso, ni la guía de integración con Telegram.
-- Activación para cuenta real (Modalidad Definitiva).
+> 💡 Esta es la versión de prueba (Trial): 14 días de uso completo, limitado a la cuenta de simulación **Sim101**, sin operativa con dinero real.
 
-Estos materiales se entregan al darte de alta como cliente. Escríbeme indicando que vienes del Trial de GitHub, y te los envío junto con las instrucciones de instalación.
+---
 
-## Instalación rápida (solo para probarla)
+## ✨ ¿Qué incluye el Trial?
 
-1. Descarga el .zip de este repositorio.
-2. En NinjaTrader 8: Herramientas → Importar → Complemento NinjaScript... y selecciona el archivo.
+- ✅ El complemento NinjaScript (`.dll` + `Info.xml`) listo para importar en NinjaTrader 8.
+- ✅ 14 días de prueba completa con las 4 estrategias de ruptura activas.
+- ✅ Notificaciones vía Telegram.
+
+## 🚫 ¿Qué no incluye?
+
+| | Trial (esta descarga) | Modalidad Definitiva |
+|---|---|---|
+| Cuenta | Solo Sim101 (simulación) | Cuenta real |
+| Manuales de instalación y uso | ❌ | ✅ |
+| Guía de integración con Telegram | ❌ | ✅ |
+| Duración | 14 días | Sin caducidad |
+
+📩 Estos materiales se entregan al darte de alta como cliente. Escríbeme indicando que vienes del Trial de GitHub, y te los envío junto con las instrucciones de instalación.
+
+---
+
+## ⚡ Instalación rápida (solo para probarla)
+
+1. Descarga el `.zip` de este repositorio.
+2. En NinjaTrader 8: **Herramientas → Importar → Complemento NinjaScript...** y selecciona el archivo.
 3. Añade la estrategia a un gráfico en tu cuenta **Sim101**.
 
 *(La configuración de parámetros y el resto del proceso se explican en el manual completo, disponible tras el alta.)*
 
-## Aviso
+---
 
-Esta estrategia es una herramienta de apoyo a la operativa discrecional/automatizada. Operar con instrumentos financieros conlleva riesgo de pérdida de capital. El Trial opera exclusivamente en cuenta de simulación.
+## ⚠️ Aviso
+
+Esta estrategia es una herramienta de apoyo a la operativa discrecional/automatizada. **Operar con instrumentos financieros conlleva riesgo de pérdida de capital.** El Trial opera exclusivamente en cuenta de simulación.
 
 ---
-📩 Contacto: mydatatraffic@gmail.com · Telegram: @MyDataTraffic
+
+<div align="center">
+
+📩 **Contacto:** mydatatraffic@gmail.com · **Telegram:** [@MyDataTraffic](https://t.me/MyDataTraffic)
+
+</div>
