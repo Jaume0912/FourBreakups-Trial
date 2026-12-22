@@ -3,10 +3,10 @@
 # ⚡ FourBreakups
 ### Estrategia automatizada de rupturas para NinjaTrader 8
 
-[![Trial](https://img.shields.io/badge/Versión-Trial%2014%20días-blue)](#instalación-rápida-solo-para-probarla)
+[![Trial](https://img.shields.io/badge/Versión-Trial%2014%20días-blue)](#instalacion-rapida)
 [![Platform](https://img.shields.io/badge/Plataforma-NinjaTrader%208-orange)](https://ninjatrader.com)
-[![Account](https://img.shields.io/badge/Cuenta-Sim101-lightgrey)](#instalación-rápida-solo-para-probarla)
-[![License](https://img.shields.io/badge/Licencia-Propietaria-red)](mailto:mydatatraffic@gmail.com)
+[![Account](https://img.shields.io/badge/Cuenta-Sim101-lightgrey)](#instalacion-rapida)
+[![License](https://img.shields.io/badge/Licencia-Propietaria-red)](https://t.me/MyDataTraffic)
 
 </div>
 
@@ -37,6 +37,7 @@
 
 ---
 
+<a name="instalacion-rapida"></a>
 ## ⚡ Instalación rápida (solo para probarla)
 
 1. Descarga el `.zip` de este repositorio.
