@@ -12,7 +12,7 @@
 
 ---
 
-**FourBreakups** integra **4 estrategias de ruptura (breakout) diferentes**, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram. Una de ellas, en este año 2026, hubiera obtenido un Profit Factor del 1,71.
+**FourBreakups** integra **4 estrategias de ruptura (breakout) diferentes**, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
 
 > 💡 Esta es la versión de prueba (Trial): 14 días de uso completo, limitado a la cuenta de simulación **Sim101**, sin operativa con dinero real.
 
@@ -40,7 +40,7 @@
 <a name="instalacion-rapida"></a>
 ## ⚡ Instalación rápida (solo para probarla)
 
-1. Descarga el `.zip` de este repositorio.
+1. [Descarga el `.zip` del Trial](https://github.com/Jaume0912/FourBreakups-Trial/releases/latest/download/FourBreakups_Of.zip) (última versión).
 2. En NinjaTrader 8: **Herramientas → Importar → Complemento NinjaScript...** y selecciona el archivo.
 3. Añade la estrategia a un gráfico en tu cuenta **Sim101**.
 
