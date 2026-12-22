@@ -56,6 +56,6 @@ Esta estrategia es una herramienta de apoyo a la operativa discrecional/automati
 
 <div align="center">
 
-📩 **Contacto:** mydatatraffic@gmail.com · **Telegram:** [@MyDataTraffic](https://t.me/MyDataTraffic)
+📩 **Contacto:** [mydatatraffic@gmail.com](mailto:mydatatraffic@gmail.com) · **Telegram:** [@MyDataTraffic](https://t.me/MyDataTraffic)
 
 </div>
