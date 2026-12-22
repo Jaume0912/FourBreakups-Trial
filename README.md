@@ -2,7 +2,7 @@
 
 **Versión de prueba (Trial, 14 días, cuenta Sim101)**
 
-FourBreakups es una estrategia automatizada para NinjaTrader 8 orientada a operar rupturas (breakouts) en condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
+FourBreakups es una estrategia automatizada para NinjaTrader 8 que integra 4 estrategias de ruptura (breakout) diferentes, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
 
 ## Qué incluye esta descarga
 
