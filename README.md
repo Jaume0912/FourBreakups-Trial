@@ -12,7 +12,7 @@
 
 ---
 
-**FourBreakups** integra **4 estrategias de ruptura (breakout) diferentes**, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram.
+**FourBreakups** integra **4 estrategias de ruptura (breakout) diferentes**, cada una orientada a distintas condiciones concretas de mercado, con gestión integrada de Take Profit y Stop Loss y notificaciones vía Telegram. Una de ellas, en este año 2026, hubiera obtenido un Profit Factor del 1,71.
 
 > 💡 Esta es la versión de prueba (Trial): 14 días de uso completo, limitado a la cuenta de simulación **Sim101**, sin operativa con dinero real.
 
